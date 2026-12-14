@@ -1,4 +1,4 @@
-# IMSAI shortcuts
+oh# IMSAI shortcuts
 
 **Start up in configuration mode**
 
